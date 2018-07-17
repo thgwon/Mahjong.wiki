@@ -1,3 +1,5 @@
 Welcome to the Mahjong wiki!
 
-# TODO LIST
+For Develop
+
+Mahjong
