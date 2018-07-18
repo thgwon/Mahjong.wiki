@@ -10,3 +10,5 @@
 ## SmallMeldedKan
 
 ## ConcealedKan
+
+## BuroFactory
