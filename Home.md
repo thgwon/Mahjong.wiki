@@ -1,5 +1,3 @@
 Welcome to the Mahjong wiki!
 
-For Develop
-
-Mahjong
+Made by thgwon(치즈와퍼)
