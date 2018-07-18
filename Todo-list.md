@@ -1,4 +1,4 @@
-TODO LIST
+# TODO LIST
 * Hand_complete_checker : check hand is complete
 * Yaku_normal : base class for normal yaku
 * Yakuman : base class for yakuman
